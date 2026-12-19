@@ -5,51 +5,92 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kevin Martinez</title>
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Cinzel:wght@500;600;700&display=swap"
+          rel="stylesheet">
 </head>
 
 <body>
 
-    <header>
-        <h1>Kevin Martinez</h1>
-        <p>Welcome to my webpage!</p>
-    </header>
+    <!-- INTRO SCREEN -->
+    <div id="intro-screen">
+        <div class="intro-content">
+            <p class="intro-subtitle">
+                ASTROPHYSICS · STELLAR FORMATION
+            </p>
+            <h1 class="gold-title">
+                Kevin Martinez
+            </h1>
+            <button id="enter-button">
+                EXPLORE MY WORLD
+                <span>↓</span>
+            </button>
+        </div>
+    </div>
 
-    <nav>
-        <a href="#about">About me</a>
-        <a href="#research">Research</a>
-        <a href="#publications">Publications</a>
-        <a href="#outreach">Outreach</a>
-        <a href="#gallery">Gallery</a>
-        <a href="#contact">Contact</a>
-    </nav>
+    <!-- MAIN WEBSITE -->
+    <div id="main-page">
+        <nav class="navbar">
+            <a href="#home" class="logo">
+                KEVIN MARTINEZ
+            </a>
 
-    <main>
-        <section id="about">
-            <h2>About me</h2>
-            <p>Hi! I am Kevin and I am a PhD candidate in Astrophysics at INAOE in Mexico.</p>
-        </section>
-
-        <section id="research">
-            <h2>Research</h2>
-            <p>My research topics are:
-                
+        <nav>
+            <a href="#about">About me</a>
+            <a href="#research">Research</a>
+            <a href="#publications">Publications</a>
+            <a href="#outreach">Outreach</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    
+        <header id="home" class="hero">
+                <div class="hero-content">
+                    <p>WELCOME TO MY ACADEMIC WEBSITE</p>
+                    <h1>Exploring the Universe</h1>
+                    <h2>PhD Student in Astrophysics</h2>
+                </div>
+        </header>
+    
+    
+        <section id="about" class="section">
+            <h2>About Me</h2>
+            <p>
+                Welcome to my academic website.
+                Here you can learn about my background,
+                research interests and scientific activities.
             </p>
         </section>
 
-        <section id="publications">
+        <section id="research" class="section">
+            <h2>Research</h2>
+            <p>
+                My research focuses on star formation,
+                stellar clusters and H II regions.
+            </p>
+        </section>
+
+        <section id="publications" class="section">
             <h2>Publications</h2>
-            <p>Coming soon...</p>
+            <p>
+                Coming soon...
+            </p>
         </section>
 
-        <section id="contact">
+        <section id="contact" class="section">
             <h2>Contact</h2>
-            <p>Institutional email: kevin.martinez@inaoe.mx</p>
+            <p>
+                Institutional email: kevin.martinez@inaoe.mx
+            </p>
         </section>
-    </main>
 
-    <footer>
-        <p>© 2027</p>
-    </footer>
+        <footer>
+            © 2026 Kevin Martinez
+        </footer>
+    </div>
 
+    <script src="script.js"></script>
 </body>
 </html>
